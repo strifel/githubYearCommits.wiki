@@ -1,7 +1,7 @@
 Its a bit tricky to configure Apache WGSI to work with githubYearCommits.
 
 First you need your normal WGSI File. <br>
-But is recommended to change the working directory, so that all paths to (e.g. database can be relative)
+But is recommended to change the working directory, so that all paths to (e.g. database can be relative)<br>
 `#! /usr/bin/python3`<br>
 `import os`<br>
 `import logging`<br>
